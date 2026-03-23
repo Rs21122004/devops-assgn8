@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Details - DevOps Assignment 8 - Full Stack Containerized Application">
+    <title>Student Details | DevOps Assignment 8</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated background particles -->
+    <div class="bg-particles" id="particles"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">DevOps Assignment 8</span>
+            </div>
+            <div class="header-badge">Full-Stack Containerized App</div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1 class="hero-title">
+                <span class="gradient-text">Student Details</span>
+            </h1>
+            <p class="hero-subtitle">Fetched dynamically from the backend API</p>
+        </section>
+
+        <!-- Student Card -->
+        <section class="card-section">
+            <div class="student-card" id="studentCard">
+                <div class="card-glow"></div>
+                <div class="card-content">
+                    <!-- Loading State -->
+                    <div class="loading" id="loadingState">
+                        <div class="spinner"></div>
+                        <p>Fetching student details...</p>
+                    </div>
+
+                    <!-- Error State -->
+                    <div class="error-state hidden" id="errorState">
+                        <span class="error-icon">⚠️</span>
+                        <p class="error-message" id="errorMessage">Unable to connect to backend API</p>
+                        <button class="retry-btn" id="retryBtn">Retry</button>
+                    </div>
+
+                    <!-- Data State -->
+                    <div class="data-state hidden" id="dataState">
+                        <div class="avatar">
+                            <span id="avatarInitials">RS</span>
+                        </div>
+
+                        <div class="detail-row">
+                            <div class="detail-item">
+                                <div class="detail-label">
+                                    <span class="label-icon">👤</span>
+                                    Student Name
+                                </div>
+                                <div class="detail-value" id="studentName">—</div>
+                            </div>
+                        </div>
+
+                        <div class="detail-row">
+                            <div class="detail-item">
+                                <div class="detail-label">
+                                    <span class="label-icon">🎫</span>
+                                    Roll Number
+                                </div>
+                                <div class="detail-value" id="rollNumber">—</div>
+                            </div>
+                        </div>
+
+                        <div class="detail-row">
+                            <div class="detail-item">
+                                <div class="detail-label">
+                                    <span class="label-icon">📋</span>
+                                    Register Number
+                                </div>
+                                <div class="detail-value" id="registerNumber">—</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- API Info -->
+        <section class="api-info">
+            <div class="api-badge">
+                <span class="api-method">GET</span>
+                <span class="api-endpoint">/api/student-details</span>
+                <span class="api-status" id="apiStatus">●</span>
+            </div>
+        </section>
+
+        <!-- Tech Stack -->
+        <section class="tech-stack">
+            <div class="tech-item">
+                <span class="tech-icon">🐍</span>
+                <span>Flask</span>
+            </div>
+            <div class="tech-divider">|</div>
+            <div class="tech-item">
+                <span class="tech-icon">🐳</span>
+                <span>Docker</span>
+            </div>
+            <div class="tech-divider">|</div>
+            <div class="tech-item">
+                <span class="tech-icon">🔧</span>
+                <span>Jenkins</span>
+            </div>
+            <div class="tech-divider">|</div>
+            <div class="tech-item">
+                <span class="tech-icon">☁️</span>
+                <span>AWS EC2</span>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Built with ❤️ for DevOps Assignment 8</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
